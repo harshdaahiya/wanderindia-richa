@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "manali",
+    "name": "Manali",
+    "location": "Himachal Pradesh, India",
+    "description": "Snow-capped Himalayan peaks, pine forests, and riverside cafes make Manali a classic mountain escape for adventure and relaxation.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Manali_%2CHimachal_Pradesh%2C_India.jpg/1280px-Manali_%2CHimachal_Pradesh%2C_India.jpg",
+    "price": 12500,
+    "duration": "4 Days / 3 Nights",
+    "activities": [
+      "Solang Valley Snow Adventure",
+      "Hadimba Temple Visit",
+      "Old Manali Cafe Walk",
+      "Beas River Rafting"
+    ]
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "location": "Goa, India",
+    "description": "Golden sandy beaches, Portuguese heritage churches, vibrant coastal markets, and relaxing sunset cruises along the Arabian Sea.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Goa%2C_India.jpg/1280px-Goa%2C_India.jpg",
+    "price": 14000,
+    "duration": "4 Days / 3 Nights",
+    "activities": [
+      "Baga and Calangute Beach Hopping",
+      "Fort Aguada Sunset View",
+      "Mandovi River Cruise",
+      "Old Goa Heritage Tour"
+    ]
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "location": "Rajasthan, India",
+    "description": "Known as the Pink City, Jaipur blends grand Rajput forts, royal palaces, colorful bazaars, and traditional Rajasthani hospitality.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Hawa_Mahal_Jaipur.jpg",
+    "price": 11000,
+    "duration": "3 Days / 2 Nights",
+    "activities": [
+      "Amber Fort Guided Tour",
+      "Hawa Mahal Photo Walk",
+      "City Palace Museum Visit",
+      "Johari Bazaar Shopping"
+    ]
+  },
+  {
+    "slug": "kerala",
+    "name": "Kerala Backwaters",
+    "location": "Alleppey & Munnar, Kerala, India",
+    "description": "Cruise tranquil palm-lined backwaters on a traditional houseboat and unwind amidst lush tea plantations in God's Own Country.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Kerala_backwaters.jpg",
+    "price": 16500,
+    "duration": "5 Days / 4 Nights",
+    "activities": [
+      "Alleppey Houseboat Cruise",
+      "Munnar Tea Estate Walk",
+      "Kathakali Cultural Show",
+      "Spice Plantation Tour"
+    ]
+  },
+  {
+    "slug": "rishikesh",
+    "name": "Rishikesh",
+    "location": "Uttarakhand, India",
+    "description": "Set along the sacred Ganga river at the foothills of the Himalayas, Rishikesh is famous for yoga retreats, river rafting, and evening aarti.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rishikesh_India.jpg/1280px-Rishikesh_India.jpg",
+    "price": 9500,
+    "duration": "3 Days / 2 Nights",
+    "activities": [
+      "Ganga River White-Water Rafting",
+      "Triveni Ghat Evening Aarti",
+      "Laxman Jhula Sightseeing",
+      "Morning Yoga Session"
+    ]
+  },
+  {
+    "slug": "darjeeling",
+    "name": "Darjeeling",
+    "location": "West Bengal, India",
+    "description": "Mist-covered hills, panoramic views of Kanchenjunga, heritage toy train rides, and world-renowned Himalayan tea gardens.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Darjeeling_-_The_City_View.jpg/1280px-Darjeeling_-_The_City_View.jpg",
+    "price": 13500,
+    "duration": "4 Days / 3 Nights",
+    "activities": [
+      "Tiger Hill Sunrise View",
+      "Darjeeling Himalayan Toy Train",
+      "Happy Valley Tea Estate Tour",
+      "Batasia Loop Visit"
+    ]
+  },
+  {
+    "slug": "udaipur",
+    "name": "Udaipur",
+    "location": "Rajasthan, India",
+    "description": "The City of Lakes enchants visitors with shimmering Lake Pichola, marble palaces, rooftop dining, and timeless Mewar architecture.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Udaipur-citypalace.jpg",
+    "price": 12000,
+    "duration": "3 Days / 2 Nights",
+    "activities": [
+      "Lake Pichola Boat Ride",
+      "City Palace Complex Tour",
+      "Saheliyon Ki Bari Gardens",
+      "Bagore Ki Haveli Folk Dance"
+    ]
+  }
+]

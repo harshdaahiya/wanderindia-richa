@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Local environment variables (never commit real Firebase keys)
+.env
+.env.local
+
+# Logs and editor files
+*.log
+.DS_Store
